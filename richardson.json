@@ -1,0 +1,26 @@
+{
+    "metadata": {
+        "company": "Richardson Wealth",
+        "year": 2025,
+        "quarter": "Q2",
+        "source_title": "View PDF",
+        "source_url": "https://richardsonwealth.com/rf-capital-q2-2025-earnings-release/"
+    },
+    "metrics": {
+        "aua_ending": 40373000000,
+        "revenue": 89261000,
+        "revenue_prev_q": 99393000,
+        "revenue_last_year_same_q": 91216000,
+        "revenue_ytd": 188654000,
+        "revenue_ytd_prev_year": 180577000,
+        "gross_margin": 49339000,
+        "ebitda": 10679000,
+        "net_income_loss": -2109000,
+        "cash_from_ops": 5517000,
+        "free_cash_flow_available_for_growth": 1825000,
+        "free_cash_flow": -228000,
+        "gross_margin_pct": 0.552749801144957,
+        "ebitda_margin": 0.11963791577508655,
+        "revenue_yoy_growth": -0.021432643395895457
+    }
+}
