@@ -1,4 +1,4 @@
-# Winnipeg Earnings API
+# Feeskal API
 
 Honestly, this started as a parody of the Quartr app.  
 But while I was writing the scrapers, I realized I could turn it into something actually  useful: a simple way to access quarterly financial data for companies based in Winnipeg wether public, private, or insurance.
